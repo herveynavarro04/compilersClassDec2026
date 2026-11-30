@@ -1,16 +1,14 @@
-program factfunc;
+program factrec;
 var n, r : int;
 
 int fact(k : int) [
-  var i, acc : int;
+  var sub : int;
   {
-    acc = 1;
-    i = 1;
-    while (i < k + 1) do {
-      acc = acc * i;
-      i = i + 1;
+    if (k < 2) {
+      return 1;
     };
-    return acc;
+    sub = fact(k - 1);
+    return k * sub;
   }
 ];
 

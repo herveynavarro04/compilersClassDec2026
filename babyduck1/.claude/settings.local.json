@@ -26,7 +26,12 @@
       "Bash(chmod +x tests/run_program.sh)",
       "Bash(bash tests/run_program.sh ./build/babyduck ./vm.py tests/runtime/valid/01_arithmetic.bd /tmp/t1.obj)",
       "Bash(bash *)",
-      "Bash(./build/babyduck tests/demo/fib.bd --quads -o tests/demo/fib.obj)"
+      "Bash(./build/babyduck tests/demo/fib.bd --quads -o tests/demo/fib.obj)",
+      "Bash(cmake --build .)",
+      "Bash(./build/babyduck tests/demo/fact_rec.bd)",
+      "Bash(./build/babyduck tests/demo/fib_rec.bd)",
+      "Bash(./build/babyduck tests/demo/fact_rec.bd -o tests/demo/fact_rec.obj)",
+      "Bash(./build/babyduck tests/demo/fib_rec.bd -o tests/demo/fib_rec.obj)"
     ]
   }
 }

@@ -1,0 +1,27 @@
+program fibrec;
+var n, i, t : int;
+
+int fib(k : int) [
+  var a, b : int;
+  {
+    if (k < 2) {
+      return k;
+    };
+    a = fib(k - 1);
+    b = fib(k - 2);
+    return a + b;
+  }
+];
+
+main {
+  print("ingresa cuantos fibonacci quieres:");
+  read(n);
+
+  i = 0;
+  while (i < n) do {
+    t = fib(i);
+    print("fib(", i, ")=", t);
+    i = i + 1;
+  };
+}
+end
