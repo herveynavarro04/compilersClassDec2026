@@ -1,0 +1,18 @@
+program fibmain;
+var n, i, x, y, z : int;
+main {
+  print("cuantos fibonacci quieres:");
+  read(n);
+
+  x = 0;
+  y = 1;
+  i = 0;
+  while (i < n) do {
+    print("fib(", i, ")=", x);
+    z = x + y;
+    x = y;
+    y = z;
+    i = i + 1;
+  };
+}
+end

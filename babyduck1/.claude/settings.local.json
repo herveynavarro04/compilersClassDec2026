@@ -25,7 +25,8 @@
       "Bash(./build/babyduck tests/runtime/valid/09_nestedcalls.bd -o foo.obj)",
       "Bash(chmod +x tests/run_program.sh)",
       "Bash(bash tests/run_program.sh ./build/babyduck ./vm.py tests/runtime/valid/01_arithmetic.bd /tmp/t1.obj)",
-      "Bash(bash *)"
+      "Bash(bash *)",
+      "Bash(./build/babyduck tests/demo/fib.bd --quads -o tests/demo/fib.obj)"
     ]
   }
 }

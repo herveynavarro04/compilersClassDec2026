@@ -1,0 +1,23 @@
+program factfunc;
+var n, r : int;
+
+int fact(k : int) [
+  var i, acc : int;
+  {
+    acc = 1;
+    i = 1;
+    while (i < k + 1) do {
+      acc = acc * i;
+      i = i + 1;
+    };
+    return acc;
+  }
+];
+
+main {
+  print("ingresa n para factorial:");
+  read(n);
+  r = fact(n);
+  print(n, "! = ", r);
+}
+end

@@ -1,0 +1,31 @@
+program fibdemo;
+var n, i, t : int;
+
+int fib(k : int) [
+  var x, y, z, j : int;
+  {
+    x = 0;
+    y = 1;
+    j = 0;
+    while (j < k) do {
+      z = x + y;
+      x = y;
+      y = z;
+      j = j + 1;
+    };
+    return x;
+  }
+];
+
+main {
+  print("ingresa cuantos fibonacci quieres:");
+  read(n);
+
+  i = 0;
+  while (i < n) do {
+    t = fib(i);
+    print("fib(", i, ")=", t);
+    i = i + 1;
+  };
+}
+end
